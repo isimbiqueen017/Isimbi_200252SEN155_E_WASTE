@@ -1,0 +1,30 @@
+
+-- ============================================
+-- TASK 4: ARCHIVE LOGGING
+-- Name :Isimbi Queen
+-- Project: E-WasteTrace Rwanda
+-- Database: ORCL19
+-- ============================================
+
+-- ARCHIVELOG is a CDB-level configuration.
+-- PDBs share the redo log infrastructure of their CDB.
+-- Therefore, one PDB cannot independently enable ARCHIVELOG.
+-- Changing the mode requires SYSDBA privileges and a CDB restart.
+
+-- Check current archive logging mode
+ARCHIVE LOG LIST;
+
+SELECT NAME, LOG_MODE
+FROM V$DATABASE;
+
+-- LOCAL INSTALLATION ONLY:
+-- The following commands must not be executed
+-- on a shared university database.
+
+-- SHUTDOWN IMMEDIATE;
+-- STARTUP MOUNT;
+-- ALTER DATABASE ARCHIVELOG;
+-- ALTER DATABASE OPEN;
+
+-- Verify after enabling locally:
+-- ARCHIVE LOG LIST;

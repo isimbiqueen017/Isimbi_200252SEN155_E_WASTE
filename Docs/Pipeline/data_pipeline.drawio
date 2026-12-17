@@ -1,0 +1,26 @@
+<mxfile host="app.diagrams.net" modified="2026-12-14T16:00:00.000Z" agent="E-WasteTrace" version="24.7.17">
+  <diagram id="ewastetrace-pipeline" name="E-WasteTrace pipeline">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="s1" value="1 · DATA SOURCE&#xa;Phase 0 / IV&#xa;Synthetic CSV · 500 records&#xa;URL/licence need confirmation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1"><mxGeometry x="50" y="130" width="330" height="150" as="geometry"/></mxCell>
+        <mxCell id="s2" value="2 · QUALITY &amp; DESIGN&#xa;Phase II / IV&#xa;34 raw fields · checks · staging&#xa;UNF → 3NF · ERD/data dictionary" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1"><mxGeometry x="440" y="130" width="330" height="150" as="geometry"/></mxCell>
+        <mxCell id="s3" value="3 · ORACLE DATABASE&#xa;Phase III&#xa;Oracle 19c PDB&#xa;ISIMBI_ADMIN · tablespaces · 10 tables" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1"><mxGeometry x="830" y="130" width="330" height="150" as="geometry"/></mxCell>
+        <mxCell id="s4" value="4 · CLEAN &amp; LOAD&#xa;Phase IV&#xa;EWASTE_STAGING_RAW → cleaning&#xa;validated rows → normalized tables" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=16;" vertex="1" parent="1"><mxGeometry x="1220" y="130" width="330" height="150" as="geometry"/></mxCell>
+        <mxCell id="s5" value="5 · BUSINESS LOGIC&#xa;Phase V&#xa;Package, procedures/functions&#xa;cursor/bulk work · analytics" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=16;" vertex="1" parent="1"><mxGeometry x="1220" y="540" width="330" height="150" as="geometry"/></mxCell>
+        <mxCell id="s6" value="6 · RULES &amp; AUDIT&#xa;Phase VI&#xa;weekday/holiday triggers&#xa;least-privilege roles · durable audit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=16;" vertex="1" parent="1"><mxGeometry x="830" y="540" width="330" height="150" as="geometry"/></mxCell>
+        <mxCell id="s7" value="7 · INNOVATION&#xa;Phase VII&#xa;Streamlit security monitor&#xa;read-only Oracle audit queries" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=16;" vertex="1" parent="1"><mxGeometry x="440" y="540" width="330" height="150" as="geometry"/></mxCell>
+        <mxCell id="s8" value="8 · FINAL RESULTS&#xa;Phase VII&#xa;traceable e-waste lifecycle&#xa;operational analytics · audit decisions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=16;" vertex="1" parent="1"><mxGeometry x="50" y="540" width="330" height="150" as="geometry"/></mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="s1" target="s2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="s2" target="s3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="s3" target="s4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="s4" target="s5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="s5" target="s6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="s6" target="s7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="s7" target="s8"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="note" value="Evidence status: Phase I swimlane and Phase 0–II research materials were not supplied. Dataset is synthetic; verify reuse terms before public release. The dashboard must be connected live to the project PDB for the defence." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=15;" vertex="1" parent="1"><mxGeometry x="180" y="790" width="1220" height="90" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
